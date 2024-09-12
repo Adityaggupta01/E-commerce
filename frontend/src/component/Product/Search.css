@@ -1,0 +1,63 @@
+
+.searchBox {
+  width:100vmax;
+  height:5vmax;
+  position:fixed;
+  top:1%;
+  justify-content: center;
+  align-items: center;
+  left: 20%;
+  position: fixed;
+  }
+  
+  .searchBox > input[type="text"] {
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.274);
+    background-color: white;
+    border: none;
+    color: rgba(0, 0, 0, 0.637);
+    padding: 1vmax 2vmax;
+    width: 50%;
+    outline: none;
+    border-radius: 0%;
+    font: 300 1.1vmax cursive;
+    box-sizing: border-box;
+    height: 8%;
+  }
+  
+  .searchBox > input[type="submit"] {
+    top: 80%;
+    position: relative;
+    height: 4.215%;
+    box-sizing: border-box;
+    max-height:100%;
+    border-radius: 0%;
+    background-color: rgba(57, 62, 63, 0.486);
+    border: none;
+    
+    width: 10%;
+    font: 3 1vmax "Roboto";
+    cursor: pointer;
+    color: white;
+    position:fixed;
+    top:1%;
+    transition: all 0.5s;
+  }
+  
+  .searchBox > input[type="submit"]:hover {
+    background-color: rgb(55, 97, 214);
+  }
+  
+  @media screen and (max-width: 600px) {
+    .searchBox > input[type="text"] {
+      width: 100%;
+      font: 300 4vw cursive;
+      height: 10%;
+    }
+  
+    .searchBox > input[type="submit"] {
+      height: 10%;
+      width: 30%;
+      font: 300 4vw "Roboto";
+    }
+  }
+  

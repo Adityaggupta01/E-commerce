@@ -1,0 +1,36 @@
+# Ignore node_modules directory
+node_modules/
+
+# Ignore build folder
+build/
+
+# Ignore environment variables
+.env
+
+# Ignore specific files
+secret.json
+
+# Ignore logs
+*.log
+backend1
+E-COmmerce.pem
+package.json
+package-lock.json
+frontend/build
+frontend/node_modules
+frontend/*
+# Ignore everything in the folder
+# folder_name/*
+
+# Allow the specific file
+# !folder_name/specific-file.js
+!frontend/src/component/Cart
+!frontend/src/actions/cartAction.js
+!frontend/src/constants/cartConstants.js
+!frontend/src/reducers/cartReducer.js
+!frontend/src/App.js
+!frontend/src/store.js
+backend/*
+!backend/controllers/productController.js
+!backend/routes/productRoute.js
+!backend/app.js

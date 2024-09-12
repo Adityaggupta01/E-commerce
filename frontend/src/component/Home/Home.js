@@ -1,0 +1,64 @@
+import React, { Fragment,useEffect } from 'react';
+import { CgMouse } from "react-icons/cg";
+import "./Home.css"
+import ProductCard from "./ProductCard.js"
+import MetaData from "../layout/MetaData";
+import Image from "../../images/Image.jpg";
+
+import { getProduct } from '../../actions/productAction.js';
+import {useDispatch,useSelector} from "react-redux";
+
+
+
+
+
+/*const product = {
+    name: "Blue Tshirt",
+    images: [{src: Image}],
+    price: "Rs. 3000",
+    _id: "aditya",
+};*/
+const Home = ()=> {
+    
+   const dispatch = useDispatch();
+   const {products, productCount}=useSelector(
+    (state)=>state.product.products
+   )
+   
+   
+   
+    
+    useEffect(()=>{
+        dispatch(getProduct());
+        
+    }, [dispatch]);
+    
+
+    return (<Fragment>
+        
+        
+        <MetaData title="ECOMMERCE" />
+        <div className="banner">
+            <p>Welcome to Ecommerce</p>
+            <h1>FIND AMAZING PRODUCTS BELOW</h1>
+            <a href="#container">
+                <button>
+                    Scroll <CgMouse/>
+                </button>
+            </a>
+        </div>
+
+        <h2 className="homeHeading">Featured Products</h2>
+
+        <div className="container" id="container">
+        {products && products.map(product =>(
+<ProductCard product={product} />
+))}
+            
+        
+        </div>
+        
+    </Fragment>
+    );
+}
+export default Home;
